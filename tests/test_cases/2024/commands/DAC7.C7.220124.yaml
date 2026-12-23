@@ -1,0 +1,5 @@
+command_id: DAC7.C7.220124
+test_cases:
+- expected_values:
+    JEEP_TID_FR: 806408970
+  response: 18DAF1C7076201243010D30A
