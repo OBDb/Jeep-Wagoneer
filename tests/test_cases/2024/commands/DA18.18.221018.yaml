@@ -1,0 +1,8 @@
+command_id: DA18.18.221018
+test_cases:
+- expected_values:
+    JEEP_TCM_TORQUE: 6
+  response: 18DAF1180562101801FA
+- expected_values:
+    JEEP_TCM_TORQUE: 13
+  response: 18DAF118056210180201

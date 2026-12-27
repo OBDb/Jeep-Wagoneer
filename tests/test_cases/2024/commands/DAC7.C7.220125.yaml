@@ -4,5 +4,8 @@ test_cases:
     JEEP_TID_RL: 805357699
   response: 18DAF1C7076201253000C883
 - expected_values:
+    JEEP_TID_RL: 805772573
+  response: 18DAF1C70762012530071D1D
+- expected_values:
     JEEP_TID_RL: 806413768
   response: 18DAF1C7076201253010E5C8

@@ -1,5 +1,8 @@
 command_id: DAC7.C7.220123
 test_cases:
 - expected_values:
+    JEEP_TID_FL: 805762415
+  response: 18DAF1C7076201233006F56F
+- expected_values:
     JEEP_TID_FL: 806412598
   response: 18DAF1C7076201233010E136
