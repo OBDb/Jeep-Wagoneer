@@ -1,0 +1,8 @@
+command_id: DA18.18.2204FE
+test_cases:
+- expected_values:
+    JEEP_ATF_T_V3: 29
+  response: 18DAF118066204FE454B4E
+- expected_values:
+    JEEP_ATF_T_V3: 33
+  response: 18DAF118066204FE494F51
